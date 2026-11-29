@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Página de donaciones de CurioMente. Estamos en construcción.">
+  <meta name="description" content="Apoya voluntariamente el crecimiento de CurioMente mediante Bre-B en Colombia.">
   <meta name="robots" content="noindex, nofollow">
   <meta name="theme-color" content="#0b1120">
   <title>Donaciones | CurioMente</title>
@@ -11,24 +11,107 @@
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
   <link href="../../assets/css/styles.css" rel="stylesheet">
   <style>
-    .donation-page { min-height: 100vh; min-height: 100dvh; padding: 3rem 0; }
-    .donation-page .hero-card { max-width: 680px; margin: 0 auto; padding: clamp(1.5rem, 5vw, 3.5rem); }
-    .donation-page h1 { font-size: clamp(2.25rem, 5vw, 3.75rem); line-height: 1.1; letter-spacing: -.05em; }
-    .donation-page .lead { margin: 0 auto 1rem; }
-    .donation-page .status-detail { color: #cbd5e1; line-height: 1.6; }
-    .donation-page .brand-dot { color: #f97316; }
+    .donation-page { min-height:100vh; min-height:100dvh; padding:clamp(1.25rem,5vw,4rem) 0; }
+    .donation-page .hero-card { max-width:760px; margin:0 auto; padding:clamp(1rem,4vw,2.5rem); }
+    .donation-page h1 { font-size:clamp(2rem,5vw,3.2rem); line-height:1.12; letter-spacing:-.045em; }
+    .donation-page .lead { margin:0 auto 1.25rem; }
+    .donation-page p, .donation-page li { line-height:1.65; }
+    .donation-page .amount { color:#fed7aa; font-size:clamp(2rem,6vw,3rem); font-weight:900; }
+    .donation-page .method { background:#fff; color:#0f172a; border-radius:20px; padding:clamp(1rem,4vw,1.75rem); margin:1rem 0; text-align:left; }
+    .donation-page .method h3 { font-weight:800; font-size:1.4rem; }
+    .donation-page .method p, .donation-page .method li { color:#334155; font-size:1.05rem; }
+    .donation-page .qr { display:block; width:100%; max-width:436px; height:auto; margin:1rem auto; image-rendering:pixelated; background:#fff; }
+    .donation-page .action { min-height:52px; width:100%; border:0; border-radius:12px; background:#9a3412; color:#fff; padding:.9rem 1rem; font-size:1.05rem; font-weight:750; cursor:pointer; }
+    .donation-page .action:hover { background:#7c2d12; }
+    .donation-page .key { width:100%; border:1px solid #64748b; border-radius:12px; background:#f1f5f9; color:#0f172a; font-weight:800; font-size:clamp(1.1rem,5vw,1.5rem); padding:.8rem; text-align:center; margin:.5rem 0 .8rem; }
+    .donation-page .notice { color:#cbd5e1; font-size:1rem; }
+    .donation-page .feedback { min-height:1.5em; font-weight:650; color:#166534; margin-top:.6rem; }
+    .donation-page .section-heading { text-align:left; font-size:1.5rem; font-weight:800; margin:1.75rem 0 .5rem; }
+    .donation-page ol { padding-left:1.4rem; }
+    .donation-page .action:focus-visible, .donation-page .key:focus-visible { outline:3px solid #2563eb; outline-offset:3px; }
   </style>
 </head>
 <body>
   <main id="contenido" class="hero donation-page">
     <div class="container hero-content text-center">
-      <section class="hero-card" aria-labelledby="titulo">
-        <span class="kicker">CurioMente <span aria-hidden="true">·</span> Donaciones</span>
-        <h1 id="titulo">Estamos en construcción<span class="brand-dot">.</span></h1>
-        <p class="lead">Gracias por tu interés en apoyar a CurioMente.</p>
-        <p class="status-detail mb-0">Estamos preparando este espacio. Por ahora, no se reciben donaciones ni se procesan pagos.</p>
-      </section>
+      <article class="hero-card" aria-labelledby="titulo">
+        <span class="kicker">CurioMente · Donaciones</span>
+        <h1 id="titulo">Ayúdanos a seguir creciendo<span class="brand-dot">.</span></h1>
+        <p class="lead">Con tu aporte voluntario nos ayudas a seguir construyendo experiencias educativas para nuestros niños.</p>
+        <div class="metric">
+          <p class="mb-1">Aporte mínimo sugerido</p>
+          <div class="amount">$50.000 COP</div>
+          <p class="notice mb-0">Puedes donar cualquier valor, menor o mayor. Cada aporte cuenta.</p>
+        </div>
+        <h2 class="section-heading">Donaciones desde Colombia</h2>
+        <p class="notice text-start">Elige la opción más cómoda para ti. Ambos métodos envían tu aporte a Global66 mediante Bre-B.</p>
+        <section class="method" aria-labelledby="qr-title">
+          <h3 id="qr-title">1. Escanea el código QR</h3>
+          <img id="payment-qr" class="qr" width="436" height="436" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAG0AAABtAQAAAACDg9L7AAAGBklEQVR4nKWVa1ST9x2Af++fF0gIEdCUSAhgEFAuoQioAbwgwSjQCYKgA+RAFeeYeKkKkZYe6qrUcnZoq3Va5YC2gmAsaQsyLrNCpkBEZB2Fc7hHgsAgIQkh+b/ktm8725d92fPt+fR8fAgb/AcUgv/ifyto3OXCc5lx1tNDTs7PxKSjbLTflJVosf6WfsMHkOXKtaMr+23axnsjMh0gsLpqc2qb1vdOT3QBEPq8gD2Z8W93LrKP9kg2gfEX/09erSm3i+QOGSbFhMY/9t+VBQFho97YaWVPerPC1+TqKZJij136jsEM9pgOzpv7EqGME+rm8RxHtrC37wsgdLc9br9O9M3MsY0uqNxJRw+T+cBlvwu78yzuXgMIqX7zcofUvoLIdxqpBzB+zD6y5WaMUvVLV9SwGLAopUNz41nJTLUwEDChK63x2sX0+0o11PfsrTuY+yJUhSePDH4U/Pr5z5g01i3WRvK4Lbaa1sCJVkTz3SsnoD1xdba8Q1EGeGt80rtNI+ucOns40ZigHPN9/vHF9nrvBH50HA+BIa+TpJ7dSvNLaWsBoF4nRt9YUo82v4uatZigVpTdBpeeie4rzP6evaTp8ZZ2dQ23LGyT+ZLOFyzbvJh3Evs/7B7yq4gSA0WkPWSmlxVo4EUzYNBeRKpu7fBOZlV7UjEm6ZM/nrK9n3UkBE8N0wEhr0usgsLLzl20Xe6+ZUChv3SQ1bmiGcIz3wGD1a9+g8Fr+ieGWuJyWIxWJwbPNU63xbndv6lwAmRZDPGw7k2bFkzG2vgA1LV9S8stn05Iro5eDMJg1Pyzj5PQFlPyZwkjHBP6g4YE9+ygpT8E8KKCDsFydJlpKvqep39IyeqwGKirUSMR11LDNS1x84mYRAGi5NaNP1OcRRRZAoTJM1tBz4kVxLAzGi4AaZ2J0Lf550srIm2vdu8hVjN3Ty4oHuQGCMOH3EORvUvbFtPHIkXjvlct75WBwTljlsO1MiwO4/wajEAR25PI0v7AuyZNDgMwymTZ7SyyO4RVrU3HpLndYY9vwffHDrICvfUbweAg8HPtCisohQylAwbb+Uetcp4j36mK9/tiDObD2/6e4/h81w/voJnDGFm56sizy29edZSP+m8AMNgfa3onCYrMsdRHIEZ22Uyn4PgK5jmpvHUWQJuxILhbp+SsHBZuNWBi9a0iGGUaKnfOyRuFctB9tpQsmFW30yo5XSmYwEErvQ++ktnPzS/1fXaFWP31G+2i+nmDpRYeCf8Glg3PQ+ezI/5aeL+d2YBhpYpd7bpDc/W6KaSoCCPae/uc474N4woly8agMrBlD1xisV+OSnO6mgYwoaNCqnumgvvWxwsuu5aSzm5RjZorxVObon/HlliQ2ZyzLlz6J28+Y2vyIIAm65CdxVKEVkqzzsoxmFqcl6uOD6czfpQwQzFp2/ytx0m6qJ5Zdf70VkCm8Z1zhx5zFBKeh8VWBjr7ozSnOs0HSiJT6YDB/EF8oGxtnZfn3cdrijGyKH+Kv80K1cijHpwZAZLiphfy5hDr62NfH4gB0EMii3sH0s/u8Wm2x4S+2eOyKml8/mWlbny2lrRGHvfYHH5XOn3yzJqXAFaFFC9cp/sUNFQBTwx653XG4PulDtJtDvUdmNDI6sYmm4SzmZmRNQN8wPtnnF7cpJXzp5Lyd2FkyWK4N3+uPgVPchnrAXDX2n7HTyQBKmKd3ojBHPrl9reVm4M5T8YYMWJi5YRekLp4QMRdLFlLR2DVux14yII/0l9fP5WLkWWTLbz29hZX5ftSGh2Q3RHm2Hm6gMc/d3FIBAiP3RvzDHCt/DVtsFMFyHqzy+7hm7pb3iXMHRwAg/DppwE4oVaf0h0YiAm95EVY7+mxWN9bnk9TG8B2kOPnph0ozu10uUNgsOk7eIPL29MK737jeQGTWn8Iq9jv7VbOUxdMAnJ8WnTyhFz3iF1O6TYCoc9dvij6UBZEptL4zkbQpxwPr/H3dgmMNCU3YAR2Dqf9SRGreLX7AQ0I48hg8RnrSmds6lyqTz+i9k95KwejEz6fX82LAOL/2MS/AMfFwk+XdXxeAAAAAElFTkSuQmCC" alt="Código QR Bre-B de Global66 para realizar un aporte voluntario a CurioMente">
+          <ol>
+            <li>Abre la aplicación de tu banco o billetera y selecciona la opción Bre-B o pagar con QR.</li>
+            <li>Escanea el código. Si estás en tu celular, guarda la imagen y úsala desde la galería si tu banco lo permite; también puedes usar la llave de la opción 2.</li>
+            <li>Escribe el valor de tu aporte, verifica el destinatario y confirma la transferencia.</li>
+          </ol>
+          <button id="save-qr" class="action" type="button">Guardar código QR</button>
+          <p id="qr-feedback" class="feedback mb-0" role="status" aria-live="polite"></p>
+        </section>
+        <section class="method" aria-labelledby="key-title">
+          <h3 id="key-title">2. Transfiere con la llave Bre-B</h3>
+          <label for="payment-key">Llave de Global66</label>
+          <input id="payment-key" class="key" value="@ALVCON982" readonly autocomplete="off" spellcheck="false">
+          <button id="copy-key" class="action" type="button">Copiar llave</button>
+          <p id="copy-feedback" class="feedback mb-2" role="status" aria-live="polite"></p>
+          <ol class="mb-0">
+            <li>Copia la llave y abre la aplicación de tu banco.</li>
+            <li>Entra a Bre-B, elige transferir con llave y pega la llave.</li>
+            <li>Ingresa el valor, verifica que el destinatario sea correcto y confirma.</li>
+          </ol>
+        </section>
+        <p class="notice text-start">Antes de confirmar, comprueba los datos del destinatario que muestra tu banco. No solicitamos contraseñas ni datos de tarjetas.</p>
+        <h2 class="section-heading">Donaciones desde otros países</h2>
+        <p class="notice text-start">Próximamente habilitaremos las opciones internacionales.</p>
+        <p class="lead mb-0">Gracias por creer en la educación y en CurioMente.</p>
+        <p class="notice mt-3 mb-0">Los aportes son voluntarios y no condicionan el acceso a la aplicación.</p>
+      </article>
     </div>
   </main>
+  <script>
+    const key = document.getElementById('payment-key');
+    const copyFeedback = document.getElementById('copy-feedback');
+    document.getElementById('copy-key').addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(key.value);
+        copyFeedback.textContent = '¡Llave copiada! Pégala en tu banco.';
+      } catch (error) {
+        key.focus();
+        key.select();
+        key.setSelectionRange(0, key.value.length);
+        copyFeedback.textContent = 'Selecciona Copiar en tu dispositivo para copiar la llave.';
+      }
+    });
+    document.getElementById('save-qr').addEventListener('click', () => {
+      const img = document.getElementById('payment-qr');
+      const feedback = document.getElementById('qr-feedback');
+      try {
+        if (!img.complete || !img.naturalWidth) throw new Error('QR no disponible');
+        const canvas = document.createElement('canvas');
+        canvas.width = img.naturalWidth * 8;
+        canvas.height = img.naturalHeight * 8;
+        const context = canvas.getContext('2d');
+        context.imageSmoothingEnabled = false;
+        context.drawImage(img, 0, 0, canvas.width, canvas.height);
+        const a = document.createElement('a');
+        a.href = canvas.toDataURL('image/png');
+        a.download = 'CurioMente-QR-Global66.png';
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        feedback.textContent = 'Si tu dispositivo lo permite, encontrarás el QR en tus descargas.';
+      } catch (error) {
+        feedback.textContent = 'Mantén presionado el QR para guardar la imagen o utiliza la llave Bre-B.';
+      }
+    });
+  </script>
 </body>
 </html>
