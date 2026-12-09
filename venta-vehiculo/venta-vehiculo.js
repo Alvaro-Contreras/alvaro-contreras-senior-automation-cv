@@ -9,7 +9,6 @@ function showPhoto(i) {
   large.src = photos[index].href;
   large.alt = original.alt;
   document.querySelector('#photo-counter').textContent = `${index + 1} / ${photos.length}`;
-  document.querySelector('#photo-caption').textContent = original.alt;
 }
 if (typeof dialog.showModal === 'function') {
   photos.forEach((anchor,i)=>anchor.addEventListener('click', e=>{
